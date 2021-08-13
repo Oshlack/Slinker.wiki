@@ -31,6 +31,8 @@ Wrong! Because so many interesting events happen within the intronic regions rig
 
 Slinker creates a bespoke superTranscript reference based on the output of the **fantastic** (Stringtie2)[http://ccb.jhu.edu/software/stringtie/]. In short, we find what transcripts belong in a case sample and a control, reference and novel. Then convert this into a superTranscript. We then do some pretty, interactive plotting. Huzzah!
 
+Slinker visualises each of the novel splicing events shown below, but naturally the transcriptome is a crazy place. So we suggest using both Slinker AND the genomic reference to figure out what is going on.
+
 <img style="display:block; margin-left: auto; margin-right: auto;" src="https://github.com/Oshlack/Slinker/blob/main/images/the-problem-solution.png" alt="Novel Splice Variants and Slinker solution" width="85%"/>
 
 ## I'm sold, let's get to it!
