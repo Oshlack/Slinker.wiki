@@ -37,7 +37,8 @@ Slinker visualises each of the novel splicing events shown below, but naturally 
 
 ## I'm sold, let's get to it!
 
-Get started (here)[https://github.com/Oshlack/Slinker/wiki/1.-Installation], dear reader!
+Get started [here](https://github.com/Oshlack/Slinker/wiki/1.-Installation), dear reader!
+
 
 
 
